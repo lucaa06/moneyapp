@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#fffaf0" />
+
+  <!-- SEO core -->
+  <title>Preventivami — Da foto a preventivo edile in 60 secondi</title>
+  <meta name="description" content="Software AI per artigiani edili: scatti le foto del cantiere, registri una nota vocale, ricevi un preventivo dettagliato in italiano pronto da mandare al cliente. Niente carta di credito." />
+  <meta name="keywords" content="software preventivi edili, app preventivi artigiani, preventivo automatico, AI preventivo cantiere, software artigiani Italia" />
+  <meta name="author" content="Preventivami" />
+  <link rel="canonical" href="https://preventivami.it/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Preventivami — Da foto a preventivo in 60 secondi" />
+  <meta property="og:description" content="L'AI che fa i preventivi al posto tuo. Per artigiani che lavorano, non scrivono." />
+  <meta property="og:url" content="https://preventivami.it/" />
+  <meta property="og:image" content="https://preventivami.it/assets/og-image.svg" />
+  <meta property="og:locale" content="it_IT" />
+  <meta property="og:site_name" content="Preventivami" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Preventivami — Da foto a preventivo in 60 secondi" />
+  <meta name="twitter:description" content="L'AI che fa i preventivi al posto tuo. Per artigiani che lavorano, non scrivono." />
+  <meta name="twitter:image" content="https://preventivami.it/assets/og-image.svg" />
+
+  <!-- Icons -->
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="/assets/favicon.svg" />
+
+  <!-- Preconnect ai font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="/assets/style.css" />
+
+  <!-- JSON-LD per SEO + AI search optimization (Claude, ChatGPT capiscono questo) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Preventivami",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "description": "Software AI che genera preventivi edili dettagliati a partire da foto del cantiere e note vocali. Pensato per artigiani italiani.",
+    "url": "https://preventivami.it",
+    "inLanguage": "it",
+    "audience": {
+      "@type": "Audience",
+      "audienceType": "Artigiani edili, idraulici, elettricisti, muratori, fabbri, falegnami"
+    },
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Free",
+        "price": "0",
+        "priceCurrency": "EUR",
+        "description": "3 preventivi al mese gratis"
+      },
+      {
+        "@type": "Offer",
+        "name": "Pro",
+        "price": "29",
+        "priceCurrency": "EUR",
+        "description": "Preventivi illimitati, esportazione PDF, listino prezzi personalizzato"
+      },
+      {
+        "@type": "Offer",
+        "name": "Studio",
+        "price": "79",
+        "priceCurrency": "EUR",
+        "description": "Per piccoli studi: fino a 5 utenti, branding personalizzato, supporto prioritario"
+      }
+    ],
+    "featureList": [
+      "Generazione preventivo da foto",
+      "Trascrizione automatica note vocali",
+      "Esportazione PDF",
+      "Listino prezzi personalizzato",
+      "Pensato per artigiani italiani"
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Come funziona Preventivami?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Carichi una o più foto del cantiere o lavoro da fare, registri una nota vocale con i dettagli (oppure scrivi), e l'AI genera un preventivo dettagliato con voci, quantità e prezzi che puoi modificare ed esportare in PDF." }
+      },
+      {
+        "@type": "Question",
+        "name": "Servono competenze tecniche per usarlo?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. Se sai usare WhatsApp, sai usare Preventivami. È pensato per artigiani che vogliono lavorare, non imparare software." }
+      },
+      {
+        "@type": "Question",
+        "name": "Posso usare i miei prezzi?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Sì. Nel piano Pro carichi il tuo listino e l'AI lo usa automaticamente. Senza listino, l'AI usa stime di mercato medio italiane che puoi modificare a mano." }
+      },
+      {
+        "@type": "Question",
+        "name": "I miei dati sono al sicuro?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Sì. Le foto e le note vocali vengono inviate solo al modello AI per generare il preventivo, non vengono salvate sui nostri server, e non vengono usate per addestrare alcun modello. Conformi al GDPR." }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ============= NAVBAR ============= -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="/" aria-label="Preventivami home">
+        <img src="/assets/logo.svg" alt="Preventivami" class="nav-logo" />
+      </a>
+      <nav class="nav-links">
+        <a href="#come-funziona">Come funziona</a>
+        <a href="#prezzi">Prezzi</a>
+        <a href="#faq">FAQ</a>
+        <a href="/app.html" class="btn btn-primary">Prova gratis →</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============= HERO ============= -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <span class="eyebrow hero-eyebrow">Per artigiani edili italiani</span>
+            <h1 class="hero-title">
+              Da foto<br/>
+              a <span class="stamp">preventivo</span><br/>
+              in <span class="accent">60 secondi.</span>
+            </h1>
+            <p class="hero-sub">
+              Scatti le foto del cantiere, registri una nota vocale con i dettagli, e ricevi un preventivo professionale pronto da mandare al cliente. Smetti di passare la sera al computer.
+            </p>
+            <div class="hero-ctas">
+              <a href="/app.html" class="btn btn-primary btn-lg">Prova gratis ora</a>
+              <a href="#come-funziona" class="btn btn-outline btn-lg">Vedi come funziona</a>
+            </div>
+            <div class="hero-trust">
+              <span>Niente carta di credito</span>
+              <span>3 preventivi gratis al mese</span>
+              <span>Cancelli quando vuoi</span>
+            </div>
+          </div>
+
+          <!-- Mock preventivo nel hero -->
+          <aside class="hero-mock" aria-label="Esempio preventivo">
+            <span class="hero-mock-tag">Anteprima</span>
+            <h4>Preventivo n° 2026-047</h4>
+            <p class="hero-mock-title">Rifacimento bagno · Sig.ra Bianchi</p>
+            <div class="hero-mock-row">
+              <span><strong>Demolizione</strong> · piastrelle pavimento</span>
+              <span>€ 480,00</span>
+            </div>
+            <div class="hero-mock-row">
+              <span><strong>Idraulica</strong> · spostamento attacchi</span>
+              <span>€ 920,00</span>
+            </div>
+            <div class="hero-mock-row">
+              <span><strong>Posa</strong> · gres porcellanato 60×60</span>
+              <span>€ 1.840,00</span>
+            </div>
+            <div class="hero-mock-row">
+              <span><strong>Sanitari</strong> · fornitura e posa</span>
+              <span>€ 1.250,00</span>
+            </div>
+            <div class="hero-mock-row">
+              <span><strong>Finiture</strong> · stuccature, silicone</span>
+              <span>€ 320,00</span>
+            </div>
+            <div class="hero-mock-total">
+              <span>Totale</span>
+              <span>€ 4.810</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============= PROBLEMA (loss aversion) ============= -->
+    <section class="problem">
+      <div class="container">
+        <span class="eyebrow">Il problema</span>
+        <h2 class="h1">Quanto ti costa davvero<br/>scrivere un preventivo?</h2>
+
+        <div class="problem-grid">
+          <div class="problem-stat reveal">
+            <div class="num">2,5h</div>
+            <h3>per ogni preventivo</h3>
+            <p>Tempo medio per misurare, calcolare, scrivere e formattare un preventivo serio. Tempo che potresti spendere in cantiere a fatturare.</p>
+          </div>
+          <div class="problem-stat reveal">
+            <div class="num">37%</div>
+            <h3>dei lavori persi</h3>
+            <p>Stima media: i clienti scelgono chi risponde prima. Se mandi il preventivo dopo 4 giorni, il vicino ha già firmato.</p>
+          </div>
+          <div class="problem-stat reveal">
+            <div class="num">€480</div>
+            <h3>persi a errori</h3>
+            <p>Una voce dimenticata, una quantità sbagliata, un prezzo non aggiornato. L'errore medio per preventivo manuale.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============= COME FUNZIONA ============= -->
+    <section id="come-funziona">
+      <div class="container">
+        <div class="sec-head">
+          <span class="eyebrow">La soluzione</span>
+          <h2 class="h1">Tre passaggi.<br/>Sessanta secondi.</h2>
+          <p class="lead">Nessun software complicato da imparare. Se sai usare WhatsApp, sai usare Preventivami.</p>
+        </div>
+
+        <div class="how-grid">
+          <div class="how-card reveal">
+            <div class="how-num">01</div>
+            <h3>Fai le foto</h3>
+            <p>Scatti col telefono il cantiere, le superfici, lo stato attuale. Anche più foto. L'AI capisce dimensioni, materiali e stato dei lavori.</p>
+          </div>
+          <div class="how-card reveal">
+            <div class="how-num">02</div>
+            <h3>Detti la voce</h3>
+            <p>Premi registra e racconti come faresti a un collega: "Cliente vuole rifare il bagno, vasca a doccia, pavimento e rivestimento, sanitari nuovi". Bastano 30 secondi.</p>
+          </div>
+          <div class="how-card reveal">
+            <div class="how-num">03</div>
+            <h3>Ricevi il preventivo</h3>
+            <p>Voci dettagliate, quantità, materiali, manodopera, totale con IVA. Modifichi quello che serve, esporti in PDF, mandi al cliente. Fatto.</p>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 64px;">
+          <a href="/app.html" class="btn btn-rust btn-lg">Prova ora — è gratis</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============= PREZZI ============= -->
+    <section id="prezzi" class="pricing">
+      <div class="container">
+        <div class="sec-head">
+          <span class="eyebrow">Prezzi onesti</span>
+          <h2 class="h1">Un preventivo vinto<br/>e l'hai già ripagato.</h2>
+          <p class="lead">Niente costi nascosti, niente impegno annuale. Cancelli con un click se non lo usi.</p>
+        </div>
+
+        <div class="pricing-grid">
+
+          <div class="price-card">
+            <h3>Free</h3>
+            <p style="color: var(--muted); font-size: 14px;">Per provare e capire</p>
+            <div class="price-num">€0<small>/mese</small></div>
+            <ul class="price-features">
+              <li>3 preventivi al mese</li>
+              <li>Generazione da foto e voce</li>
+              <li>Esportazione PDF</li>
+              <li>Watermark Preventivami</li>
+            </ul>
+            <a href="/app.html" class="btn btn-outline">Inizia gratis</a>
+          </div>
+
+          <div class="price-card featured">
+            <span class="price-tag">Più scelto</span>
+            <h3>Pro</h3>
+            <p style="color: rgba(255,250,240,0.6); font-size: 14px;">Per il singolo artigiano</p>
+            <div class="price-num">
+              <span class="price-strike">€49</span>€29<small>/mese</small>
+            </div>
+            <ul class="price-features">
+              <li>Preventivi <strong>illimitati</strong></li>
+              <li>Listino prezzi personalizzato</li>
+              <li>Logo e dati ditta sul PDF</li>
+              <li>Cronologia preventivi</li>
+              <li>Supporto via email</li>
+              <li>Niente watermark</li>
+            </ul>
+            <a href="/app.html" class="btn btn-rust">Prova 7 giorni gratis</a>
+          </div>
+
+          <div class="price-card">
+            <h3>Studio</h3>
+            <p style="color: var(--muted); font-size: 14px;">Per piccoli studi</p>
+            <div class="price-num">€79<small>/mese</small></div>
+            <ul class="price-features">
+              <li>Tutto del piano Pro</li>
+              <li>Fino a 5 utenti</li>
+              <li>Cartelle clienti condivise</li>
+              <li>Branding completo</li>
+              <li>Supporto prioritario</li>
+            </ul>
+            <a href="/app.html" class="btn btn-outline">Inizia ora</a>
+          </div>
+
+        </div>
+
+        <p style="text-align: center; margin-top: 40px; font-size: 14px; color: var(--muted);">
+          Prezzi IVA esclusa · Pagamento mensile · Annulli quando vuoi
+        </p>
+      </div>
+    </section>
+
+    <!-- ============= FAQ ============= -->
+    <section id="faq">
+      <div class="container">
+        <div class="sec-head">
+          <span class="eyebrow">Domande frequenti</span>
+          <h2 class="h1">Tutto quello che<br/>vuoi sapere.</h2>
+        </div>
+
+        <div class="faq-list">
+
+          <details class="faq-item" open>
+            <summary class="faq-q">
+              Le foto bastano davvero a fare un preventivo?
+              <span class="icon">+</span>
+            </summary>
+            <p class="faq-a">Le foto da sole no. Per questo aggiungi una nota vocale dove racconti il lavoro come lo racconteresti a un collega. L'AI combina foto e voce e ti dà una bozza dettagliata che tu puoi correggere. Con la pratica, il 90% delle volte basta una sola passata di modifica.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-q">
+              Posso usare i miei prezzi e il mio listino?
+              <span class="icon">+</span>
+            </summary>
+            <p class="faq-a">Sì. Nel piano Pro carichi il tuo listino (anche un foglio Excel o una foto di un listino cartaceo) e l'AI lo usa al posto delle stime di mercato. Senza listino, parte da medie italiane che modifichi prima di inviare.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-q">
+              Funziona per il mio mestiere specifico?
+              <span class="icon">+</span>
+            </summary>
+            <p class="faq-a">Funziona per: edilizia generale, idraulica, elettrico, ristrutturazioni bagni e cucine, tinteggiatura, posa pavimenti, infissi, fabbri, falegnami, giardinieri, ditte di pulizia. Se hai un mestiere molto specifico (restauro, monumentale, marittimo) scrivici e valutiamo insieme.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-q">
+              I miei dati e quelli dei clienti sono al sicuro?
+              <span class="icon">+</span>
+            </summary>
+            <p class="faq-a">Sì. Le foto e le note vocali vengono inviate al modello AI solo per generare il preventivo. Non vengono usate per addestrare alcun modello, non vengono cedute a terzi, e nel piano Pro il preventivo finito è criptato. Conformi GDPR. Cancelli tutto in qualunque momento.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-q">
+              E se l'AI sbaglia un calcolo?
+              <span class="icon">+</span>
+            </summary>
+            <p class="faq-a">Può succedere — è una bozza intelligente, non un oracolo. Per questo prima di inviare al cliente puoi modificare ogni voce, quantità e prezzo. Il vantaggio è che parti dall'80% già fatto invece che da un foglio bianco.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-q">
+              Posso annullare quando voglio?
+              <span class="icon">+</span>
+            </summary>
+            <p class="faq-a">Sì, in qualunque momento, dal pannello del tuo account. Niente vincoli, niente penali, niente telefonate al call center. Se annulli oggi, usi il servizio fino alla fine del mese pagato e poi torni al piano Free.</p>
+          </details>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============= CTA FINALE ============= -->
+    <section class="cta-final">
+      <div class="container">
+        <span class="eyebrow" style="color: var(--paper); margin-bottom: 24px;">Inizia oggi</span>
+        <h2 class="h-display" style="color: var(--paper);">Il prossimo preventivo<br/>fallo in 60 secondi.</h2>
+        <p style="margin: 24px auto 40px; max-width: 50ch;">Senza carta di credito. Senza vincoli. I primi tre preventivi sono gratis, e te li tieni tutti.</p>
+        <a href="/app.html" class="btn btn-primary btn-lg">Prova Preventivami ora →</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============= FOOTER ============= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="/assets/logo.svg" alt="Preventivami" style="height: 40px; filter: invert(1); margin-bottom: 16px;" />
+          <p style="color: rgba(255,250,240,0.7); font-size: 14px; max-width: 36ch;">
+            L'AI che fa i preventivi al posto tuo.<br/>Per artigiani che lavorano, non scrivono.
+          </p>
+        </div>
+        <div>
+          <h4>Prodotto</h4>
+          <ul>
+            <li><a href="#come-funziona">Come funziona</a></li>
+            <li><a href="#prezzi">Prezzi</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="/app.html">Prova gratis</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legale</h4>
+          <ul>
+            <li><a href="/privacy.html">Privacy</a></li>
+            <li><a href="/termini.html">Termini</a></li>
+            <li><a href="mailto:ciao@preventivami.it">Contatti</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Preventivami · P.IVA da inserire</span>
+        <span>Fatto in Italia · 🇮🇹</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Reveal-on-scroll
+    if ('IntersectionObserver' in window) {
+      const obs = new IntersectionObserver((entries) => {
+        entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); obs.unobserve(e.target); } });
+      }, { threshold: 0.15 });
+      document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    }
+  </script>
+
+</body>
+</html>

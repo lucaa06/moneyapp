@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 56" role="img" aria-label="Preventivami">
+  <defs>
+    <style>
+      .mark { fill: #1a1a1a; }
+      .accent { fill: #ff6b35; }
+      .word { fill: #1a1a1a; font-family: "Bricolage Grotesque", "Helvetica Neue", sans-serif; font-weight: 800; font-size: 28px; letter-spacing: -0.02em; }
+    </style>
+  </defs>
+  <!-- icona: squadra da cantiere stilizzata + punto arancio (la firma) -->
+  <g transform="translate(4,8)">
+    <path class="mark" d="M0 40 L0 0 L40 0 L40 8 L8 8 L8 40 Z"/>
+    <rect class="accent" x="14" y="14" width="20" height="6"/>
+    <rect class="accent" x="14" y="26" width="12" height="6"/>
+    <circle class="accent" cx="44" cy="40" r="4"/>
+  </g>
+  <text x="60" y="38" class="word">Preventivami</text>
+</svg>
